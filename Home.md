@@ -3,5 +3,5 @@ This project is wants to be a template to create a REST API secured with JWT tok
 The wiki will contain the main documentation to be able to know the used design patterns, project structure and more useful informations.
 
 # Sections
-- [Project structure TODO](#)
-- [Design patterns TODO](#)
+- [Project structure TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Project-Structure)
+- [Design patterns TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Design-Patterns)
