@@ -3,6 +3,6 @@ This project wants to be a template to create a FastAPI REST API secured with JW
 This wiki contains all the main informations and documentation about, design patterns, eventual libraries usage, project structure and more useful informations. Everything can be found in the sections below.
 
 # Sections
-- [Best practices & adopted conventions TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Best-Practices)
+- [Best practices & adopted conventions](https://github.com/cedrata/fastapi-auth-template/wiki/Best-Practices) DOING
 - [Project structure TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Project-Structure)
 - [Design patterns TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Design-Patterns)
