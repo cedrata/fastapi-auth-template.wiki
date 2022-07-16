@@ -29,3 +29,6 @@ Since the it has been decided to use the OOP "interface" concept to write an int
 ## Ignoring return types
 In addiction to that I want to add [this section](https://namingconvention.org/python/underscore.html) synthesized in the following sentence, to ignore the return type of a function/method simply use the underscore. An example is added to make it clearer: ```_ = function_that_return_something()```. This is done in order to make clear that the method is able to return something and eventually a value can be stored.
 
+# Formatting
+To assicure consinstency in the code aspect a formatter has been used, for this project [black](https://pypi.org/project/black/) has been chosed. To help install the required extensions on your Text Editor/IDE to use the formatter directly from your UI.\
+Important is to remember to always order your imports, VSCode allows you to do it by right-clicking and select "order imports..." after the python extension is installed.
