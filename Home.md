@@ -1,8 +1,8 @@
 # FastAPI auth template
-This project is wants to be a template to create a REST API secured with JWT token and roles (in future maybe OAuth2).
-The wiki will contain the main documentation to be able to know the used design patterns, project structure and more useful informations.
+This project wants to be a template to create a FastAPI REST API secured with JWT token and roles, OAuth is now not available but it will be considered.\
+This wiki contains all the main informations and documentation about, design patterns, eventual libraries usage, project structure and more useful informations. Everything can be found in the sections below.
 
 # Sections
-- [Best practices TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Best-Practices)
+- [Best practices & adopted conventions TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Best-Practices)
 - [Project structure TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Project-Structure)
 - [Design patterns TODO](https://github.com/cedrata/fastapi-auth-template/wiki/Design-Patterns)
